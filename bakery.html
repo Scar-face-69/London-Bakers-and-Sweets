@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artisan Bakery — London Bakers & Sweets</title>
+    <meta name="description"
+        content="Fresh artisan breads, croissants, and cakes baked every morning by our master bakers in Covent Garden since 2005." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Display:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+</head>
+
+<body class="page-bakery">
+
+    <!-- ═══ HEADER PLACEHOLDER ═══ -->
+    <header id="header-placeholder"></header>
+
+    <section class="page-hero">
+        <div class="page-hero-glow"></div>
+        <div class="page-hero-content">
+            <span class="page-hero-label">Artisan Baking</span>
+            <span class="page-hero-title">Artisan Bakery</span>
+            <p class="page-hero-subtitle">Baked fresh every morning since 2005</p>
+        </div>
+    </section>
+
+    <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+            <span>SWEETS ✦ BAKERY ✦ GIFT HAMPERS ✦ FRESH DAILY ✦ COVENT GARDEN ✦ EST. 2005 ✦ ARTISAN BAKED ✦ LONDON
+                ✦</span>
+            <span>SWEETS ✦ BAKERY ✦ GIFT HAMPERS ✦ FRESH DAILY ✦ COVENT GARDEN ✦ EST. 2005 ✦ ARTISAN BAKED ✦ LONDON
+                ✦</span>
+            <span>SWEETS ✦ BAKERY ✦ GIFT HAMPERS ✦ FRESH DAILY ✦ COVENT GARDEN ✦ EST. 2005 ✦ ARTISAN BAKED ✦ LONDON
+                ✦</span>
+        </div>
+    </div>
+
+    <!-- Row 1: Sourdough (large) + Croissant (small) -->
+    <div class="product-row-section">
+        <div style="max-width:1400px; margin:0 auto;">
+            <span class="section-label">Artisan Baking</span>
+            <div class="product-row wide-left">
+
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/sourdough-loaf.png" alt="Sourdough Loaf" loading="eager" />
+                    </div>
+                    <div class="product-card-body">
+                        <h2 class="product-name">Sourdough Loaf</h2>
+                        <p class="product-desc">A long-fermented sourdough with a crisp, tangy crust and open crumb.
+                            Baked in a stone-deck oven using our 12-year-old starter. The flagship of our bread
+                            programme.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$6.99</span>
+                            <span class="product-weight">800g</span>
+                        </div>
+                        <button class="details-btn" onclick="toggleDetails(this)">Details &amp; Nutrition <em
+                                class="chevron">▾</em></button>
+                        <div class="details-drawer">
+                            <div class="drawer-inner">
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Ingredients</span>
+                                    <p class="drawer-text">Organic strong white bread flour, wholemeal flour, active
+                                        sourdough starter (water, flour), sea salt, filtered water.</p>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Nutrition per 100g</span>
+                                    <table class="nutrition-table">
+                                        <tr>
+                                            <td>Energy</td>
+                                            <td>245 kcal</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Total Fat</td>
+                                            <td>1.2g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Carbohydrates</td>
+                                            <td>48g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sugars</td>
+                                            <td>1g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Protein</td>
+                                            <td>8.5g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sodium</td>
+                                            <td>380mg</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Allergens</span>
+                                    <p class="drawer-text">Contains gluten (wheat). Dairy-free, egg-free, nut-free.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/butter-crossiant.png" alt="Butter Croissant" loading="eager" />
+                    </div>
+                    <div class="product-card-body">
+                        <h2 class="product-name">Butter Croissant</h2>
+                        <p class="product-desc">Laminated with premium French butter for 81 layers of flaky, golden
+                            perfection. Baked to order every morning.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$3.99</span>
+                            <span class="product-weight">120g</span>
+                        </div>
+                        <button class="details-btn" onclick="toggleDetails(this)">Details &amp; Nutrition <em
+                                class="chevron">▾</em></button>
+                        <div class="details-drawer">
+                            <div class="drawer-inner">
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Ingredients</span>
+                                    <p class="drawer-text">Strong white flour, French unsalted butter (84% fat), whole
+                                        milk, sugar, salt, instant yeast, egg (for egg wash).</p>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Nutrition per 100g</span>
+                                    <table class="nutrition-table">
+                                        <tr>
+                                            <td>Energy</td>
+                                            <td>406 kcal</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Total Fat</td>
+                                            <td>21g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Carbohydrates</td>
+                                            <td>48g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sugars</td>
+                                            <td>6g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Protein</td>
+                                            <td>8g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sodium</td>
+                                            <td>440mg</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Allergens</span>
+                                    <p class="drawer-text">Contains gluten (wheat), milk, eggs. May contain tree nuts.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Row 2: Dark Chocolate Cake + Cinnamon Roll (equal) -->
+    <div class="product-row-section">
+        <div style="max-width:1400px; margin:0 auto;">
+            <div class="product-row equal">
+
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/dark-chocolate-cake.png" alt="Dark Chocolate Cake" loading="lazy" />
+                    </div>
+                    <div class="product-card-body">
+                        <h2 class="product-name">Dark Chocolate Cake</h2>
+                        <p class="product-desc">Rich Belgian chocolate sponge with ganache frosting, chocolate shards,
+                            and a dusting of cocoa. Our signature celebration cake.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$24.99</span>
+                            <span class="product-weight">1 kg</span>
+                        </div>
+                        <button class="details-btn" onclick="toggleDetails(this)">Details &amp; Nutrition <em
+                                class="chevron">▾</em></button>
+                        <div class="details-drawer">
+                            <div class="drawer-inner">
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Ingredients</span>
+                                    <p class="drawer-text">Plain flour, Belgian dark chocolate (72% cocoa), caster
+                                        sugar, free-range eggs, unsalted butter, buttermilk, cocoa powder, baking
+                                        powder, bicarbonate of soda, vanilla extract, sea salt.</p>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Nutrition per 100g</span>
+                                    <table class="nutrition-table">
+                                        <tr>
+                                            <td>Energy</td>
+                                            <td>380 kcal</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Total Fat</td>
+                                            <td>20g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Carbohydrates</td>
+                                            <td>46g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sugars</td>
+                                            <td>34g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Protein</td>
+                                            <td>5g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sodium</td>
+                                            <td>210mg</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Allergens</span>
+                                    <p class="drawer-text">Contains gluten (wheat), milk, eggs, soya (in chocolate). May
+                                        contain tree nuts.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/cinnamon-rolls.png" alt="Cinnamon Roll" loading="lazy" />
+                    </div>
+                    <div class="product-card-body">
+                        <h2 class="product-name">Cinnamon Roll</h2>
+                        <p class="product-desc">Pillowy soft yeast rolls swirled with brown sugar and cinnamon, finished
+                            with a warm cream-cheese glaze. Best enjoyed fresh from the oven.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$4.99</span>
+                            <span class="product-weight">150g</span>
+                        </div>
+                        <button class="details-btn" onclick="toggleDetails(this)">Details &amp; Nutrition <em
+                                class="chevron">▾</em></button>
+                        <div class="details-drawer">
+                            <div class="drawer-inner">
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Ingredients</span>
+                                    <p class="drawer-text">Strong white flour, whole milk, unsalted butter, free-range
+                                        egg, instant yeast, sugar, salt, brown sugar, ground cinnamon, cream cheese,
+                                        icing sugar, vanilla extract.</p>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Nutrition per 100g</span>
+                                    <table class="nutrition-table">
+                                        <tr>
+                                            <td>Energy</td>
+                                            <td>368 kcal</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Total Fat</td>
+                                            <td>14g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Carbohydrates</td>
+                                            <td>55g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sugars</td>
+                                            <td>28g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Protein</td>
+                                            <td>7g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sodium</td>
+                                            <td>310mg</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Allergens</span>
+                                    <p class="drawer-text">Contains gluten (wheat), milk, eggs. Nut-free.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Row 3: Blueberry Muffin (small) + Victoria Sponge (large) -->
+    <div class="product-row-section">
+        <div style="max-width:1400px; margin:0 auto;">
+            <div class="product-row wide-right">
+
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/blueberry-muffin.png" alt="Blueberry Muffin" loading="lazy" />
+                    </div>
+                    <div class="product-card-body">
+                        <h2 class="product-name">Blueberry Muffin</h2>
+                        <p class="product-desc">Moist, generously filled muffins bursting with fresh blueberries and
+                            crowned with a golden streusel topping.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$3.49</span>
+                            <span class="product-weight">110g</span>
+                        </div>
+                        <button class="details-btn" onclick="toggleDetails(this)">Details &amp; Nutrition <em
+                                class="chevron">▾</em></button>
+                        <div class="details-drawer">
+                            <div class="drawer-inner">
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Ingredients</span>
+                                    <p class="drawer-text">Self-raising flour, caster sugar, free-range eggs, unsalted
+                                        butter, whole milk, vanilla extract, fresh blueberries, plain flour, brown
+                                        sugar, oats (streusel topping).</p>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Nutrition per 100g</span>
+                                    <table class="nutrition-table">
+                                        <tr>
+                                            <td>Energy</td>
+                                            <td>320 kcal</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Total Fat</td>
+                                            <td>14g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Carbohydrates</td>
+                                            <td>44g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sugars</td>
+                                            <td>24g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Protein</td>
+                                            <td>5g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sodium</td>
+                                            <td>180mg</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Allergens</span>
+                                    <p class="drawer-text">Contains gluten (wheat, oats), milk, eggs. Nut-free.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/Victoria-sponge.png" alt="Victoria Sponge" loading="lazy" />
+                    </div>
+                    <div class="product-card-body">
+                        <h2 class="product-name">Victoria Sponge</h2>
+                        <p class="product-desc">The quintessential British cake. Light vanilla sponge layers sandwiched
+                            with strawberry jam and whipped cream. A timeless celebration of British baking tradition.
+                        </p>
+                        <div class="product-meta">
+                            <span class="product-price">$22.99</span>
+                            <span class="product-weight">900g</span>
+                        </div>
+                        <button class="details-btn" onclick="toggleDetails(this)">Details &amp; Nutrition <em
+                                class="chevron">▾</em></button>
+                        <div class="details-drawer">
+                            <div class="drawer-inner">
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Ingredients</span>
+                                    <p class="drawer-text">Self-raising flour, caster sugar, unsalted butter, free-range
+                                        eggs, vanilla extract, baking powder, strawberry preserve, double cream, icing
+                                        sugar.</p>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Nutrition per 100g</span>
+                                    <table class="nutrition-table">
+                                        <tr>
+                                            <td>Energy</td>
+                                            <td>360 kcal</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Total Fat</td>
+                                            <td>18g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Carbohydrates</td>
+                                            <td>45g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sugars</td>
+                                            <td>30g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Protein</td>
+                                            <td>5.5g</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Sodium</td>
+                                            <td>190mg</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                <div class="drawer-section">
+                                    <span class="drawer-label">Allergens</span>
+                                    <p class="drawer-text">Contains gluten (wheat), milk, eggs. May contain soya.
+                                        Nut-free.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══ FOOTER PLACEHOLDER ═══ -->
+    <footer id="footer-placeholder"></footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

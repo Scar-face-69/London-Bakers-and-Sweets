@@ -1,0 +1,1198 @@
+/* ── HOME PAGE (index.html) ── */
+.page-home .hero {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.page-home .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: url('../images/hero.png') center/cover no-repeat;
+    z-index: 0;
+}
+
+.page-home .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(13, 8, 5, 0.88) 40%, rgba(13, 8, 5, 0.28) 100%);
+    z-index: 1;
+}
+
+.page-home .hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2.5rem;
+    padding-top: 72px;
+}
+
+.page-home .hero-inner {
+    max-width: 61.8%;
+}
+
+.page-home .hero-label {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--gold);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 1.8rem;
+    display: block;
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.2s forwards;
+}
+
+.page-home .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(4.5rem, 10vw, 9rem);
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+    margin-bottom: 0;
+    display: block;
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.35s forwards;
+}
+
+.page-home .hero-subtitle {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(2.5rem, 5.5vw, 5rem);
+    font-weight: 400;
+    color: var(--gold-lt);
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+    display: block;
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.45s forwards;
+}
+
+.page-home .hero-rule {
+    width: 310px;
+    height: 1px;
+    background: linear-gradient(to right, var(--gold), transparent);
+    margin: 1.8rem 0;
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.55s forwards;
+}
+
+.page-home .hero-tagline {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: rgba(245, 240, 232, 0.8);
+    line-height: 1.75;
+    max-width: 480px;
+    margin-bottom: 2.5rem;
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.65s forwards;
+}
+
+.page-home .hero-ctas {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.75s forwards;
+}
+
+.page-home .hero-stats {
+    position: absolute;
+    bottom: 3rem;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2.5rem;
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.9s forwards;
+}
+
+.page-home .hero-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 3rem;
+    position: relative;
+}
+
+.page-home .hero-stat+.hero-stat::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 20%;
+    bottom: 20%;
+    width: 1px;
+    background: rgba(196, 154, 60, 0.35);
+}
+
+.page-home .hero-stat strong {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    color: var(--gold-lt);
+    line-height: 1;
+}
+
+.page-home .hero-stat span {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(245, 240, 232, 0.65);
+    margin-top: 0.3rem;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page-home .about-preview {
+    background: var(--cream);
+    padding: 7rem 2.5rem;
+}
+
+.page-home .about-grid {
+    display: grid;
+    grid-template-columns: 38.2% 1fr;
+    gap: 5rem;
+    align-items: start;
+}
+
+.page-home .about-pull {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+    font-weight: 400;
+    color: var(--ink);
+    line-height: 1.4;
+    border-left: 4px solid var(--gold);
+    padding-left: 2rem;
+}
+
+.page-home .about-prose p {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--ink-light);
+    line-height: 1.85;
+    margin-bottom: 1.4rem;
+}
+
+.page-home .about-prose p:last-child {
+    margin-bottom: 0;
+}
+
+.page-home .award-badges {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    margin-top: 2.5rem;
+}
+
+.page-home .award-badge {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 0.35rem 1rem;
+    border-radius: 50px;
+}
+
+.page-home .events-section {
+    background: var(--ink);
+    padding: 7rem 2.5rem;
+}
+
+.page-home .events-section .section-label {
+    color: var(--gold);
+}
+
+.page-home .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 1.05;
+    margin-bottom: 3rem;
+}
+
+.page-home .events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.page-home .event-card {
+    background: var(--black);
+    border-top: 2px solid var(--gold);
+    padding: 2rem;
+    transition: border-color 0.3s;
+}
+
+.page-home .event-card.upcoming {
+    border-color: var(--gold-lt);
+    box-shadow: 0 0 24px rgba(232, 200, 122, 0.07);
+}
+
+.page-home .event-tag {
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.page-home .event-card.upcoming .event-tag {
+    color: var(--gold);
+}
+
+.page-home .event-date {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    color: var(--gold);
+    margin-bottom: 0.6rem;
+}
+
+.page-home .event-title {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--cream);
+    margin-bottom: 0.8rem;
+    line-height: 1.2;
+}
+
+.page-home .event-desc {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: rgba(245, 240, 232, 0.65);
+    line-height: 1.75;
+}
+
+@media (max-width: 1024px) {
+    .page-home .about-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .page-home .events-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .page-home .hero-stats {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-home .hero-inner {
+        max-width: 100%;
+    }
+
+    .page-home .hero-title {
+        font-size: clamp(3rem, 12vw, 5rem);
+    }
+
+    .page-home .hero-subtitle {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .page-home .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-home .hero-stats {
+        flex-direction: row;
+        gap: 0;
+    }
+
+    .page-home .hero-stat {
+        padding: 0.8rem 1.5rem;
+    }
+}
+
+/* ── SHARED PAGE HERO (SWEETS, BAKERY, HAMPERS, CONTACT) ── */
+.page-hero {
+    height: 50vh;
+    min-height: 360px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: var(--ink);
+    padding-top: 72px;
+    overflow: hidden;
+}
+
+.page-hero-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 60% 70% at 50% 60%, rgba(196, 154, 60, 0.14) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.page-hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.page-hero-label {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 1.2rem;
+}
+
+.page-hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 0.95;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.page-hero-subtitle {
+    font-family: var(--font-body);
+    font-style: italic;
+    font-size: 1.05rem;
+    font-weight: 300;
+    color: rgba(232, 200, 122, 0.9);
+}
+
+@media (max-width: 768px) {
+    .page-hero {
+        min-height: 280px;
+    }
+}
+
+/* ── PRODUCTS SECTION (SWEETS & BAKERY) ── */
+.products-section {
+    padding: 5rem 2.5rem 6rem;
+    background: var(--cream);
+}
+
+.product-row-section {
+    background: var(--cream);
+    padding: 3rem 2.5rem;
+}
+
+.product-row-section:first-of-type {
+    padding-top: 5rem;
+}
+
+.product-row-section:last-of-type {
+    padding-bottom: 6rem;
+}
+
+/* Golden ratio asymmetric product rows */
+.product-row {
+    display: grid;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.product-row.wide-left {
+    grid-template-columns: 61.8fr 38.2fr;
+}
+
+.product-row.equal {
+    grid-template-columns: 1fr 1fr;
+}
+
+.product-row.wide-right {
+    grid-template-columns: 38.2fr 61.8fr;
+}
+
+/* Product card */
+.product-card {
+    background: var(--white);
+    overflow: visible; /* must be visible so floating drawer isn't clipped */
+    position: relative;
+    border: 1px solid rgba(196, 154, 60, 0.12);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    border-color: rgba(196, 154, 60, 0.35);
+    box-shadow: 0 12px 40px rgba(26, 16, 8, 0.09);
+}
+
+.product-card-image {
+    height: 260px;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(135deg, rgba(196, 154, 60, 0.1), rgba(232, 200, 122, 0.2) 100%);
+}
+
+.product-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-card-image img {
+    transform: scale(1.04);
+}
+
+/* Gold left border reveal on hover */
+.product-card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--gold);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.4s ease;
+    z-index: 2;
+}
+
+.product-card:hover::before {
+    transform: scaleY(1);
+}
+
+.product-card-body {
+    padding: 1.8rem;
+}
+
+.product-name {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 0.6rem;
+    line-height: 1.1;
+}
+
+.product-desc {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 1.4rem;
+}
+
+.product-meta {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-top: 1px solid rgba(196, 154, 60, 0.15);
+    padding-top: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+.product-price {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--gold);
+    line-height: 1;
+}
+
+.product-weight {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    background: var(--cream-dark);
+    padding: 0.25rem 0.7rem;
+    border-radius: 50px;
+}
+
+.details-btn {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: none;
+    border: 1px solid rgba(196, 154, 60, 0.35);
+    padding: 0.55rem 1.2rem;
+    cursor: pointer;
+    width: 100%;
+    min-height: 44px;
+    transition: background 0.2s, color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.details-btn:hover {
+    background: rgba(196, 154, 60, 0.06);
+}
+
+.details-btn .chevron {
+    font-size: 0.7rem;
+    transition: transform 0.3s;
+    font-style: normal;
+}
+
+/* Details drawer — overlays card content, anchored inside its own card */
+.details-drawer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 200;
+    background: var(--white);
+    border: 1px solid rgba(196, 154, 60, 0.35);
+    box-shadow: 0 -4px 32px rgba(26, 16, 8, 0.14), 0 2px 8px rgba(26, 16, 8, 0.06);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity 0.22s ease, transform 0.22s ease;
+    max-height: 70%;
+    overflow-y: auto;
+}
+
+.details-drawer.open {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0);
+}
+
+/* flip-down: not enough space above — open downward from top of card instead */
+.details-drawer.flip-down {
+    bottom: auto;
+    top: 0;
+    transform: translateY(-8px);
+    box-shadow: 0 4px 32px rgba(26, 16, 8, 0.14), 0 2px 8px rgba(26, 16, 8, 0.06);
+}
+
+.details-drawer.flip-down.open {
+    transform: translateY(0);
+}
+
+.drawer-inner {
+    padding: 1.5rem;
+}
+
+.drawer-label {
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+    display: block;
+}
+
+.drawer-text {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--ink-light);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.drawer-text:last-child {
+    margin-bottom: 0;
+}
+
+/* Nutrition table inside drawer */
+.nutrition-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    margin-top: 0.5rem;
+}
+
+.nutrition-table tr {
+    border-bottom: 1px solid rgba(196, 154, 60, 0.1);
+}
+
+.nutrition-table tr:last-child {
+    border-bottom: none;
+}
+
+.nutrition-table td {
+    padding: 0.45rem 0;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.nutrition-table td:last-child {
+    text-align: right;
+    color: var(--ink);
+    font-weight: 400;
+}
+
+/* Legacy selectors for details drawer (used in some pages as .product-details / .details-inner) */
+.product-details {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.4s ease;
+    background: var(--cream);
+}
+
+.details-inner {
+    padding: 1.5rem;
+    border-top: 1px solid rgba(196, 154, 60, 0.15);
+}
+
+.details-inner h5 {
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+}
+
+.details-inner p {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.details-inner p:last-child {
+    margin-bottom: 0;
+}
+
+.page-sweets .products-section:nth-of-type(even),
+.page-bakery .products-section:nth-of-type(even) {
+    background: var(--cream);
+}
+
+@media (max-width: 1024px) {
+    .product-row.wide-left,
+    .product-row.equal,
+    .product-row.wide-right {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-card-image {
+        height: 200px;
+    }
+
+    .product-row-section {
+        padding: 2rem 1.2rem;
+    }
+}
+
+/* ── HAMPERS SECTION ── */
+.page-hampers .hampers-section {
+    background: var(--cream);
+    padding: 5rem 2.5rem 7rem;
+}
+
+.page-hampers .hamper-card {
+    position: relative;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(196, 154, 60, 0.18);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 320px;
+    transition: border-color 0.3s;
+}
+
+.page-hampers .hamper-card:hover {
+    border-color: rgba(196, 154, 60, 0.45);
+}
+
+.page-hampers .hamper-card:last-child {
+    margin-bottom: 0;
+}
+
+/* Featured card — luminous gold gradient border */
+.page-hampers .hamper-card.featured {
+    border: 2px solid transparent;
+    background-image: linear-gradient(var(--ink), var(--ink)), linear-gradient(135deg, var(--gold) 0%, var(--gold-lt) 30%, var(--gold) 55%, #a07828 75%, var(--gold) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+/* Left side: watermark number + name + description */
+.page-hampers .hamper-left {
+    padding: 3rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: var(--black);
+}
+
+.page-hampers .hamper-watermark {
+    position: absolute;
+    top: 50%;
+    left: 2rem;
+    transform: translateY(-50%);
+    font-family: var(--font-display);
+    font-size: clamp(6rem, 10vw, 10rem);
+    font-weight: 700;
+    color: rgba(196, 154, 60, 0.1);
+    line-height: 1;
+    user-select: none;
+    pointer-events: none;
+    letter-spacing: -0.05em;
+}
+
+.page-hampers .hamper-content {
+    position: relative;
+    z-index: 1;
+}
+
+.page-hampers .hamper-number-label {
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+    display: block;
+}
+
+.page-hampers .hamper-name {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    font-weight: 400;
+    color: var(--cream);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+.page-hampers .hamper-desc {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: rgba(245, 240, 232, 0.75);
+    line-height: 1.8;
+    max-width: 400px;
+}
+
+/* Right side: items list + price */
+.page-hampers .hamper-right {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--black);
+    border-left: 1px solid rgba(196, 154, 60, 0.12);
+}
+
+.page-hampers .hamper-items-label {
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+    display: block;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(196, 154, 60, 0.18);
+}
+
+.page-hampers .hamper-items {
+    list-style: none;
+    flex: 1;
+    margin-bottom: 2rem;
+}
+
+.page-hampers .hamper-items li {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: rgba(245, 240, 232, 0.82);
+    padding: 0.4rem 0;
+    border-bottom: 1px solid rgba(196, 154, 60, 0.06);
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.page-hampers .hamper-items li::before {
+    content: '✦';
+    color: var(--gold);
+    font-size: 0.5rem;
+    flex-shrink: 0;
+    opacity: 0.7;
+}
+
+.page-hampers .hamper-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    border-top: 1px solid rgba(196, 154, 60, 0.18);
+    padding-top: 1.2rem;
+}
+
+.page-hampers .hamper-price {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 300;
+    color: var(--gold-lt);
+    line-height: 1;
+}
+
+.page-hampers .hamper-weight {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin-bottom: 0.4rem;
+    display: block;
+}
+
+.page-hampers .h-btn {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--gold);
+    border: none;
+    padding: 0.8rem 1.8rem;
+    min-height: 44px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.page-hampers .h-btn:hover {
+    background: var(--gold-lt);
+}
+
+.page-hampers .most-popular-badge {
+    position: absolute;
+    top: 1rem;
+    right: -2.5rem;
+    background: var(--gold);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    padding: 0.4rem 3rem;
+    transform: rotate(45deg);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+@media (max-width: 1024px) {
+    .page-hampers .hamper-card {
+        grid-template-columns: 1fr;
+    }
+
+    .page-hampers .hamper-right {
+        border-left: none;
+        border-top: 1px solid rgba(196, 154, 60, 0.12);
+    }
+
+    .page-hampers .hamper-watermark {
+        font-size: clamp(4rem, 15vw, 8rem);
+    }
+}
+
+@media (max-width: 768px) {
+    .page-hampers .hamper-card {
+        grid-template-columns: 1fr;
+    }
+
+    .page-hampers .hamper-left,
+    .page-hampers .hamper-right {
+        padding: 2rem;
+    }
+}
+
+/* ── CONTACT SECTION ── */
+.page-contact .contact-section {
+    background: var(--cream);
+    padding: 6rem 2.5rem 4rem;
+}
+
+.page-contact .contact-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 61.8fr 38.2fr;
+    gap: 6rem;
+    align-items: start;
+}
+
+/* ── FORM ── */
+.page-contact .contact-form-col h2 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 300;
+    color: var(--ink);
+    line-height: 1.1;
+    margin-bottom: 2.5rem;
+}
+
+.page-contact .form-group {
+    margin-bottom: 2rem;
+}
+
+.page-contact .form-label {
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.page-contact .form-input,
+.page-contact .form-select,
+.page-contact .form-textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(58, 35, 20, 0.3);
+    border-radius: 0;
+    padding: 0.7rem 0;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--ink);
+    outline: none;
+    transition: border-color 0.3s, background 0.3s;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.page-contact .form-input::placeholder,
+.page-contact .form-textarea::placeholder {
+    color: rgba(122, 101, 85, 0.6);
+    font-style: italic;
+}
+
+.page-contact .form-input:focus,
+.page-contact .form-select:focus,
+.page-contact .form-textarea:focus {
+    border-bottom: 2px solid var(--gold);
+    background: rgba(196, 154, 60, 0.04);
+}
+
+.page-contact .form-select {
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c49a3c' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 0.5rem center;
+    cursor: pointer;
+}
+
+.page-contact .form-select option {
+    background: var(--white);
+    color: var(--ink);
+}
+
+.page-contact .form-textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.7;
+}
+
+.page-contact .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.page-contact .btn-submit {
+    width: 100%;
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--cream);
+    background: var(--ink);
+    border: none;
+    padding: 1.1rem 2rem;
+    min-height: 44px;
+    cursor: pointer;
+    transition: background 0.25s, color 0.25s;
+    margin-top: 0.5rem;
+}
+
+.page-contact .btn-submit:hover {
+    background: var(--gold);
+    color: var(--ink);
+}
+
+/* ── CONTACT INFO PANEL ── */
+.page-contact .contact-info-col {
+    padding-top: 4.5rem;
+}
+
+.page-contact .info-block {
+    margin-bottom: 2.5rem;
+}
+
+.page-contact .info-block h3 {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.page-contact .info-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: var(--gold);
+}
+
+.page-contact .info-block p,
+.page-contact .info-block a {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.75;
+    text-decoration: none;
+    display: block;
+    transition: color 0.2s;
+}
+
+.page-contact .info-block a:hover {
+    color: var(--ink-light);
+}
+
+/* Opening hours table */
+.page-contact .hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+}
+
+.page-contact .hours-table tr {
+    border-bottom: 1px solid rgba(122, 101, 85, 0.15);
+}
+
+.page-contact .hours-table tr:last-child {
+    border-bottom: none;
+}
+
+.page-contact .hours-table td {
+    padding: 0.7rem 0;
+    color: var(--muted);
+}
+
+.page-contact .hours-table td:last-child {
+    text-align: right;
+    color: var(--ink);
+}
+
+/* Map specific styles */
+.page-contact .map-block {
+    margin-top: 3rem;
+}
+
+.page-contact .map-embed {
+    width: 100%;
+    height: 250px;
+    background: var(--cream-dark);
+    position: relative;
+    border: 1px solid rgba(196, 154, 60, 0.2);
+    filter: sepia(0.6) hue-rotate(20deg) contrast(0.8) brightness(1.1);
+}
+
+/* ── MAP ── */
+.map-section {
+    background: var(--cream);
+    padding: 0 2.5rem 5rem;
+}
+
+.map-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.map-label {
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 1.5rem;
+}
+
+.map-frame {
+    width: 100%;
+    height: 420px;
+    border: 1px solid var(--gold);
+    border-radius: 0;
+    display: block;
+    filter: sepia(0.4) contrast(1.1) brightness(0.85);
+}
+
+@media (max-width: 1024px) {
+    .page-contact .contact-inner {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+
+    .page-contact .contact-info-col {
+        padding-top: 0;
+        border-top: 1px solid rgba(196, 154, 60, 0.2);
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-contact .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .map-frame {
+        height: 280px;
+    }
+}
